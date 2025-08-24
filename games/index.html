@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koleksi Game Online Gratis - Kontekst Lora</title>
+    <meta name="description" content="Mainkan 100+ game online gratis terbaik di Kontekst Lora. Koleksi lengkap game aksi, puzzle, arcade, strategi dan olahraga dalam bahasa Indonesia.">
+    <meta name="keywords" content="game online, game gratis, koleksi game, game indonesia, permainan browser, game aksi, game puzzle">
+    <meta name="author" content="Kontekst Lora Gaming">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Koleksi Game Online Gratis - Kontekst Lora">
+    <meta property="og:description" content="Mainkan 100+ game online gratis terbaik dengan koleksi lengkap game berkualitas tinggi.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kontextlora.site/games/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Koleksi Game Online Gratis",
+      "description": "Koleksi lengkap game online gratis terbaik Indonesia",
+      "url": "https://kontextlora.site/games/",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": "100+"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="nav-logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">Kontekst Lora</span>
+                </a>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="/" class="nav-link">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/games/" class="nav-link active">Game</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle">Kategori</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/kategori/aksi.html">Game Aksi</a></li>
+                                <li><a href="/kategori/puzzle.html">Game Puzzle</a></li>
+                                <li><a href="/kategori/arcade.html">Game Arcade</a></li>
+                                <li><a href="/kategori/strategi.html">Game Strategi</a></li>
+                                <li><a href="/kategori/olahraga.html">Game Olahraga</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/blog/" class="nav-link">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/tentang-kami.html" class="nav-link">Tentang</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/kontak.html" class="nav-link">Kontak</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Cari game..." class="search-input" id="searchInput">
+                        <button class="search-btn" id="searchBtn">🔍</button>
+                    </div>
+                    
+                    <button class="nav-toggle" id="nav-toggle">
+                        <span class="nav-toggle-icon"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="/">Beranda</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Game</span>
+            </div>
+            <h1 class="page-title">Koleksi Game Online Gratis</h1>
+            <p class="page-subtitle">Mainkan 100+ game berkualitas tinggi langsung di browser tanpa perlu download</p>
+        </div>
+    </section>
+
+    <!-- Game Filters -->
+    <section class="game-filters">
+        <div class="container">
+            <div class="filter-controls">
+                <div class="filter-group">
+                    <label>Kategori:</label>
+                    <select class="filter-select" id="categoryFilter">
+                        <option value="">Semua Kategori</option>
+                        <option value="aksi">Game Aksi</option>
+                        <option value="puzzle">Game Puzzle</option>
+                        <option value="arcade">Game Arcade</option>
+                        <option value="strategi">Game Strategi</option>
+                        <option value="olahraga">Game Olahraga</option>
+                        <option value="balap">Game Balap</option>
+                        <option value="petualangan">Game Petualangan</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Urutkan:</label>
+                    <select class="filter-select" id="sortFilter">
+                        <option value="popular">Paling Populer</option>
+                        <option value="newest">Terbaru</option>
+                        <option value="rating">Rating Tertinggi</option>
+                        <option value="name">Nama A-Z</option>
+                    </select>
+                </div>
+                
+                <div class="view-controls">
+                    <button class="view-btn active" data-view="grid" title="Tampilan Grid">⊞</button>
+                    <button class="view-btn" data-view="list" title="Tampilan List">☰</button>
+                </div>
+            </div>
+            
+            <div class="games-count">
+                Menampilkan <span id="gamesCount">30</span> dari <span id="totalGames">100+</span> game
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Grid -->
+    <section class="games-section">
+        <div class="container">
+            <div class="games-grid" id="gamesGrid">
+                <!-- Game Card 1: Robo Tracker -->
+                <div class="game-card" data-category="aksi" onclick="playGame('robo-tracker')">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/robo-tracker/icon/robo-tracker.png?w=105" alt="Robo Tracker" loading="lazy">
+                        <div class="play-overlay">
+                            <button class="play-btn">🎮 Main Sekarang</button>
+                        </div>
+                        <div class="game-category">Aksi</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Robo Tracker</h3>
+                        <p class="game-description">Bergabunglah sebagai robot heroik yang melawan invasi dalam petualangan platformer yang mendebarkan!</p>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.8</span>
+                            </div>
+                            <span class="game-plays">12.5K dimainkan</span>
+                        </div>
+                        <a href="/games/robo-tracker.html" class="game-link">Lihat Detail</a>
+                    </div>
+                </div>
+
+                <!-- Game Card 2: Spell Caster IO -->
+                <div class="game-card" data-category="strategi" onclick="playGame('spell-caster-io')">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/spell-caster-io/icon/spell-caster-io.png?w=105" alt="Spell Caster IO" loading="lazy">
+                        <div class="play-overlay">
+                            <button class="play-btn">🎮 Main Sekarang</button>
+                        </div>
+                        <div class="game-category">Strategi</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Spell Caster IO</h3>
+                        <p class="game-description">Terjun ke arena penyihir yang penuh warna dan gunakan strategi untuk mengumpulkan orb magis!</p>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.7</span>
+                            </div>
+                            <span class="game-plays">8.3K dimainkan</span>
+                        </div>
+                        <a href="/games/spell-caster-io.html" class="game-link">Lihat Detail</a>
+                    </div>
+                </div>
+
+                <!-- Game Card 3: Time Master -->
+                <div class="game-card" data-category="puzzle" onclick="playGame('time-master')">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/time-master/icon/time-master.png?w=105" alt="Time Master" loading="lazy">
+                        <div class="play-overlay">
+                            <button class="play-btn">🎮 Main Sekarang</button>
+                        </div>
+                        <div class="game-category">Puzzle</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Time Master</h3>
+                        <p class="game-description">Kendalikan waktu itu sendiri dalam dunia yang mendebarkan di mana setiap gerakan sangat penting!</p>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.9</span>
+                            </div>
+                            <span class="game-plays">15.2K dimainkan</span>
+                        </div>
+                        <a href="/games/time-master.html" class="game-link">Lihat Detail</a>
+                    </div>
+                </div>
+
+                <!-- Continue with more games to reach 20+ total... -->
+                
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="load-more-section">
+                <button class="btn btn-outline" id="loadMoreBtn">Muat Lebih Banyak Game</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🎮</span>
+                        <span class="logo-text">Kontekst Lora</span>
+                    </div>
+                    <p class="footer-description">
+                        Platform game online gratis terbaik Indonesia dengan koleksi lengkap game berkualitas tinggi untuk semua usia.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Game</h3>
+                    <ul class="footer-links">
+                        <li><a href="/kategori/aksi.html">Game Aksi</a></li>
+                        <li><a href="/kategori/puzzle.html">Game Puzzle</a></li>
+                        <li><a href="/kategori/arcade.html">Game Arcade</a></li>
+                        <li><a href="/kategori/strategi.html">Game Strategi</a></li>
+                        <li><a href="/kategori/olahraga.html">Game Olahraga</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="/kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                        <li><a href="/syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+                        <li><a href="/kebijakan-cookie.html">Kebijakan Cookie</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2024 Kontekst Lora. Semua hak cipta dilindungi undang-undang.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+    <!-- Game Modal -->
+    <div class="game-modal" id="gameModal">
+        <div class="game-modal-content">
+            <button class="game-modal-close" id="closeModal">&times;</button>
+            <iframe class="game-iframe" id="gameIframe" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/js/main.js"></script>
+    
+    <style>
+    /* Page-specific styles */
+    .page-header {
+        background: linear-gradient(135deg, var(--bg-dark), var(--bg-light));
+        padding: 8rem 0 4rem;
+        text-align: center;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .breadcrumb {
+        margin-bottom: 2rem;
+        font-size: var(--font-size-sm);
+    }
+    
+    .breadcrumb a {
+        color: var(--text-secondary);
+        text-decoration: none;
+        transition: var(--transition);
+    }
+    
+    .breadcrumb a:hover {
+        color: var(--primary);
+    }
+    
+    .breadcrumb-separator {
+        margin: 0 0.5rem;
+        color: var(--text-muted);
+    }
+    
+    .breadcrumb-current {
+        color: var(--primary);
+    }
+    
+    .page-title {
+        font-size: var(--font-size-4xl);
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+    
+    .page-subtitle {
+        font-size: var(--font-size-lg);
+        color: var(--text-secondary);
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .game-filters {
+        background: var(--bg-card);
+        padding: 2rem 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .filter-controls {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .filter-group {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .filter-group label {
+        color: var(--text-secondary);
+        font-weight: 500;
+    }
+    
+    .filter-select {
+        background: var(--bg-dark);
+        border: 1px solid var(--border-color);
+        color: var(--text-primary);
+        padding: 0.5rem 1rem;
+        border-radius: var(--border-radius-sm);
+        outline: none;
+        cursor: pointer;
+    }
+    
+    .view-controls {
+        display: flex;
+        gap: 0.5rem;
+    }
+    
+    .view-btn {
+        background: var(--bg-dark);
+        border: 1px solid var(--border-color);
+        color: var(--text-secondary);
+        width: 40px;
+        height: 40px;
+        border-radius: var(--border-radius-sm);
+        cursor: pointer;
+        transition: var(--transition);
+    }
+    
+    .view-btn.active,
+    .view-btn:hover {
+        background: var(--primary);
+        color: var(--text-inverse);
+        border-color: var(--primary);
+    }
+    
+    .games-count {
+        color: var(--text-muted);
+        font-size: var(--font-size-sm);
+    }
+    
+    .game-link {
+        display: inline-block;
+        color: var(--primary);
+        text-decoration: none;
+        font-size: var(--font-size-sm);
+        font-weight: 500;
+        margin-top: 0.5rem;
+        transition: var(--transition);
+    }
+    
+    .game-link:hover {
+        color: var(--primary-light);
+    }
+    
+    .load-more-section {
+        text-align: center;
+        margin-top: 4rem;
+    }
+    </style>
+</body>
+</html>

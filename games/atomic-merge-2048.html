@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atomic Merge 2048 - Main Game Puzzle Gratis | Kontekst Lora</title>
+    <meta name="description" content="Mainkan Atomic Merge 2048 gratis! Gabungkan angka dalam puzzle merging yang adictive. Strategi dan logika diperlukan untuk mencapai angka 2048.">
+    <meta name="keywords" content="atomic merge 2048, puzzle game, merge game, 2048, game puzzle, game gratis, game online, number puzzle">
+    <meta name="author" content="Kontekst Lora Gaming">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Atomic Merge 2048 - Main Game Puzzle Gratis">
+    <meta property="og:description" content="Gabungkan angka dalam puzzle merging yang adictive dan menantang!">
+    <meta property="og:type" content="game">
+    <meta property="og:url" content="https://kontextlora.site/games/atomic-merge-2048.html">
+    <meta property="og:image" content="https://img.gamepix.com/games/atomic-merge-2048/cover/atomic-merge-2048.png?w=320">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Game",
+      "name": "Atomic Merge 2048",
+      "description": "Gabungkan blok jatuh dalam balap menuju 2048! Strategis drop dan merge untuk mencegah kekacauan kosmik.",
+      "url": "https://kontextlora.site/games/atomic-merge-2048.html",
+      "image": "https://img.gamepix.com/games/atomic-merge-2048/cover/atomic-merge-2048.png?w=320",
+      "gameLocation": "https://kontextlora.site/games/atomic-merge-2048.html",
+      "genre": "Puzzle",
+      "playMode": "SinglePlayer",
+      "applicationCategory": "Game",
+      "operatingSystem": "Web Browser",
+      "contentRating": "Everyone",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.6",
+        "bestRating": "5",
+        "ratingCount": "2150"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "IDR"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="nav-logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">Kontekst Lora</span>
+                </a>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="/" class="nav-link">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/games/" class="nav-link active">Game</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle">Kategori</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/kategori/aksi.html">Game Aksi</a></li>
+                                <li><a href="/kategori/puzzle.html">Game Puzzle</a></li>
+                                <li><a href="/kategori/arcade.html">Game Arcade</a></li>
+                                <li><a href="/kategori/strategi.html">Game Strategi</a></li>
+                                <li><a href="/kategori/olahraga.html">Game Olahraga</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/blog/" class="nav-link">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/tentang-kami.html" class="nav-link">Tentang</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/kontak.html" class="nav-link">Kontak</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Cari game..." class="search-input" id="searchInput">
+                        <button class="search-btn" id="searchBtn">🔍</button>
+                    </div>
+                    
+                    <button class="nav-toggle" id="nav-toggle">
+                        <span class="nav-toggle-icon"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Game Header -->
+    <section class="game-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="/">Beranda</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="/games/">Game</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="/kategori/puzzle.html">Game Puzzle</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Atomic Merge 2048</span>
+            </div>
+            
+            <div class="game-header-content">
+                <div class="game-thumbnail-large">
+                    <img src="https://img.gamepix.com/games/atomic-merge-2048/cover/atomic-merge-2048.png?w=320" alt="Atomic Merge 2048 Cover" loading="eager">
+                    <div class="play-overlay-large">
+                        <button class="play-btn-large" onclick="playGame('atomic-merge-2048')">
+                            🎮 Main Sekarang
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="game-info-large">
+                    <div class="game-category-badge">Game Puzzle</div>
+                    <h1 class="game-title-large">Atomic Merge 2048</h1>
+                    <p class="game-description-large">
+                        Gabungkan blok jatuh dalam balap mendebarkan menuju 2048! Strategiskan drop dan merge angka 
+                        untuk mencegah kekacauan kosmik dalam puzzle matematika yang adiktif ini. Setiap gerakan 
+                        memerlukan perencanaan matang karena ruang terbatas dan blok terus berjatuhan. 
+                        Gunakan skill logika dan reflex untuk mencapai skor tertinggi!
+                    </p>
+                    
+                    <div class="game-stats">
+                        <div class="stat-item">
+                            <div class="stat-icon">⭐</div>
+                            <div class="stat-info">
+                                <div class="stat-value">4.6/5</div>
+                                <div class="stat-label">Rating</div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-info">
+                                <div class="stat-value">21.5K</div>
+                                <div class="stat-label">Dimainkan</div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon">🏷️</div>
+                            <div class="stat-info">
+                                <div class="stat-value">Gratis</div>
+                                <div class="stat-label">Harga</div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon">📱</div>
+                            <div class="stat-info">
+                                <div class="stat-value">Semua</div>
+                                <div class="stat-label">Platform</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="game-actions">
+                        <button class="btn btn-primary btn-large" onclick="playGame('atomic-merge-2048')">
+                            🎮 Main Game
+                        </button>
+                        <button class="btn btn-secondary" onclick="shareGame()">
+                            📤 Bagikan
+                        </button>
+                        <button class="btn btn-outline" onclick="addToFavorites()">
+                            ❤️ Favorit
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Content -->
+    <section class="game-content">
+        <div class="container">
+            <div class="content-layout">
+                <div class="main-content">
+                    <!-- Game Instructions -->
+                    <div class="content-section">
+                        <h2 class="section-title">Cara Bermain Atomic Merge 2048</h2>
+                        <div class="game-instructions">
+                            <h3>Kontrol Dasar:</h3>
+                            <ul class="instruction-list">
+                                <li><strong>Mouse/Touch:</strong> Pilih posisi drop blok</li>
+                                <li><strong>Klik/Tap:</strong> Drop blok ke posisi yang dipilih</li>
+                                <li><strong>A/D atau Panah:</strong> Gerakkan blok kiri/kanan</li>
+                                <li><strong>Spasi:</strong> Drop blok cepat</li>
+                                <li><strong>R:</strong> Restart level</li>
+                                <li><strong>P:</strong> Pause game</li>
+                            </ul>
+                            
+                            <h3>Gameplay:</h3>
+                            <ol class="gameplay-steps">
+                                <li>Blok dengan angka akan jatuh dari atas</li>
+                                <li>Posisikan blok di tempat yang strategis</li>
+                                <li>Gabungkan dua blok dengan angka yang sama</li>
+                                <li>Blok akan merge menjadi angka yang lebih tinggi (2+2=4, 4+4=8, dll)</li>
+                                <li>Hindari tumpukan mencapai bagian atas area permainan</li>
+                                <li>Targetkan mencapai blok 2048 untuk kemenangan</li>
+                                <li>Lanjutkan untuk skor yang lebih tinggi setelah mencapai 2048</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <!-- Game Tips -->
+                    <div class="content-section">
+                        <h2 class="section-title">Tips & Trik</h2>
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <div class="tip-icon">🧠</div>
+                                <h4>Rencanakan Strategi</h4>
+                                <p>Jangan hanya fokus pada merge satu blok. Pikirkan chain reaction dan combo untuk efisiensi maksimal.</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <div class="tip-icon">📍</div>
+                                <h4>Kelola Ruang</h4>
+                                <p>Jaga area tengah tetap rendah. Gunakan sisi-sisi untuk menyimpan blok bernilai tinggi sementara.</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <div class="tip-icon">⚡</div>
+                                <h4>Timing Perfect</h4>
+                                <p>Tunggu momen yang tepat untuk drop. Kadang menunggu beberapa detik bisa membuat perbedaan besar.</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <div class="tip-icon">🎯</div>
+                                <h4>Target Combo</h4>
+                                <p>Cari peluang untuk multiple merge sekaligus. Combo besar memberikan poin bonus yang signifikan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Game Features -->
+                    <div class="content-section">
+                        <h2 class="section-title">Fitur Game</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <div class="feature-icon">🔢</div>
+                                <div class="feature-content">
+                                    <h4>Matematika Adiktif</h4>
+                                    <p>Kombinasi sempurna antara skill matematika dan strategi dalam gameplay yang mudah dipelajari namun sulit dikuasai.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">⚛️</div>
+                                <div class="feature-content">
+                                    <h4>Tema Atomic</h4>
+                                    <p>Desain visual yang memukau dengan tema atomic dan efek partikel yang smooth dan satisfying.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">🏃</div>
+                                <div class="feature-content">
+                                    <h4>Fast-Paced Action</h4>
+                                    <p>Berbeda dari 2048 klasik, blok terus jatuh menambah elemen time pressure yang mendebarkan.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">🏆</div>
+                                <div class="feature-content">
+                                    <h4>Sistema Skor</h4>
+                                    <p>Multiple achievement dan leaderboard untuk mengukur kemampuan dan bersaing dengan pemain lain.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="sidebar">
+                    <!-- Game Info Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Informasi Game</h3>
+                        <div class="game-info-list">
+                            <div class="info-item">
+                                <span class="info-label">Developer:</span>
+                                <span class="info-value">GamePix</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Genre:</span>
+                                <span class="info-value">Puzzle, 2048</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Mode:</span>
+                                <span class="info-value">Single Player</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Ukuran:</span>
+                                <span class="info-value">Browser Game</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Bahasa:</span>
+                                <span class="info-value">English</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Umur:</span>
+                                <span class="info-value">Semua Umur</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tags Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Tags</h3>
+                        <div class="tags-container">
+                            <span class="tag">2048</span>
+                            <span class="tag">puzzle</span>
+                            <span class="tag">merge</span>
+                            <span class="tag">matematika</span>
+                            <span class="tag">strategi</span>
+                            <span class="tag">logika</span>
+                            <span class="tag">atomic</span>
+                            <span class="tag">casual</span>
+                        </div>
+                    </div>
+
+                    <!-- Share Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Bagikan Game</h3>
+                        <div class="share-buttons">
+                            <a href="#" class="share-btn facebook" onclick="shareToFacebook()">
+                                📘 Facebook
+                            </a>
+                            <a href="#" class="share-btn twitter" onclick="shareToTwitter()">
+                                🐦 Twitter
+                            </a>
+                            <a href="#" class="share-btn whatsapp" onclick="shareToWhatsApp()">
+                                💬 WhatsApp
+                            </a>
+                            <a href="#" class="share-btn copy" onclick="copyLink()">
+                                📋 Copy Link
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Games -->
+    <section class="related-games">
+        <div class="container">
+            <h2 class="section-title">Game Serupa</h2>
+            <div class="games-grid">
+                <div class="game-card" onclick="window.location.href='/games/safari-match.html'">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/safari-match/icon/safari-match.png?w=105" alt="Safari Match" loading="lazy">
+                        <div class="game-category">Puzzle</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Safari Match</h3>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card" onclick="window.location.href='/games/spell-caster-io.html'">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/spell-caster-io/icon/spell-caster-io.png?w=105" alt="Spell Caster IO" loading="lazy">
+                        <div class="game-category">Strategi</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Spell Caster IO</h3>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.7</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card" onclick="window.location.href='/games/time-master.html'">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/time-master/icon/time-master.png?w=105" alt="Time Master" loading="lazy">
+                        <div class="game-category">Puzzle</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Time Master</h3>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🎮</span>
+                        <span class="logo-text">Kontekst Lora</span>
+                    </div>
+                    <p class="footer-description">
+                        Platform game online gratis terbaik Indonesia dengan koleksi lengkap game berkualitas tinggi untuk semua usia.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Game</h3>
+                    <ul class="footer-links">
+                        <li><a href="/kategori/aksi.html">Game Aksi</a></li>
+                        <li><a href="/kategori/puzzle.html">Game Puzzle</a></li>
+                        <li><a href="/kategori/arcade.html">Game Arcade</a></li>
+                        <li><a href="/kategori/strategi.html">Game Strategi</a></li>
+                        <li><a href="/kategori/olahraga.html">Game Olahraga</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="/kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                        <li><a href="/syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+                        <li><a href="/kebijakan-cookie.html">Kebijakan Cookie</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Game Modal -->
+    <div class="game-modal" id="gameModal">
+        <div class="game-modal-content">
+            <button class="game-modal-close" id="closeModal">&times;</button>
+            <iframe class="game-iframe" id="gameIframe" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/js/main.js"></script>
+    
+    <script>
+        // Game-specific functionality
+        function shareGame() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Atomic Merge 2048 - Game Puzzle Online Gratis',
+                    text: 'Mainkan Atomic Merge 2048 gratis di Kontekst Lora!',
+                    url: window.location.href
+                });
+            } else {
+                copyLink();
+            }
+        }
+        
+        function addToFavorites() {
+            const favorites = JSON.parse(localStorage.getItem('favorite_games') || '[]');
+            const gameId = 'atomic-merge-2048';
+            
+            if (!favorites.includes(gameId)) {
+                favorites.push(gameId);
+                localStorage.setItem('favorite_games', JSON.stringify(favorites));
+                showNotification('Game ditambahkan ke favorit!', 'success');
+            } else {
+                showNotification('Game sudah ada di favorit!', 'info');
+            }
+        }
+        
+        function shareToFacebook() {
+            window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}`, '_blank');
+        }
+        
+        function shareToTwitter() {
+            const text = 'Mainkan Atomic Merge 2048 gratis di Kontekst Lora!';
+            window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(window.location.href)}`, '_blank');
+        }
+        
+        function shareToWhatsApp() {
+            const text = `Mainkan Atomic Merge 2048 gratis di Kontekst Lora! ${window.location.href}`;
+            window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
+        }
+        
+        function copyLink() {
+            navigator.clipboard.writeText(window.location.href).then(() => {
+                showNotification('Link berhasil disalin!', 'success');
+            });
+        }
+    </script>
+    
+    <style>
+    /* Game page specific styles */
+    .game-header {
+        background: linear-gradient(135deg, var(--bg-dark), var(--bg-light));
+        padding: 8rem 0 4rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .game-header-content {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 3rem;
+        align-items: start;
+    }
+    
+    .game-thumbnail-large {
+        position: relative;
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        aspect-ratio: 16/9;
+    }
+    
+    .game-thumbnail-large img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .play-overlay-large {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: var(--transition);
+    }
+    
+    .game-thumbnail-large:hover .play-overlay-large {
+        opacity: 1;
+    }
+    
+    .play-btn-large {
+        background: var(--primary);
+        color: var(--text-inverse);
+        border: none;
+        padding: 1rem 2rem;
+        border-radius: var(--border-radius);
+        font-size: var(--font-size-lg);
+        font-weight: 600;
+        cursor: pointer;
+        transition: var(--transition);
+    }
+    
+    .game-category-badge {
+        display: inline-block;
+        background: var(--accent);
+        color: var(--text-inverse);
+        padding: 0.5rem 1rem;
+        border-radius: var(--border-radius-sm);
+        font-size: var(--font-size-sm);
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+    
+    .game-title-large {
+        font-size: var(--font-size-4xl);
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+    }
+    
+    .game-description-large {
+        font-size: var(--font-size-lg);
+        color: var(--text-secondary);
+        line-height: 1.7;
+        margin-bottom: 2rem;
+    }
+    
+    .game-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .stat-item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 1rem;
+        background: var(--bg-card);
+        border-radius: var(--border-radius);
+    }
+    
+    .stat-icon {
+        font-size: 1.5rem;
+    }
+    
+    .stat-value {
+        font-size: var(--font-size-lg);
+        font-weight: 600;
+        color: var(--primary);
+    }
+    
+    .stat-label {
+        font-size: var(--font-size-sm);
+        color: var(--text-muted);
+    }
+    
+    .game-actions {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .btn-large {
+        padding: 1rem 2rem;
+        font-size: var(--font-size-lg);
+    }
+    
+    .content-layout {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 3rem;
+        margin-top: 3rem;
+    }
+    
+    .content-section {
+        background: var(--bg-card);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        margin-bottom: 2rem;
+    }
+    
+    .instruction-list,
+    .gameplay-steps {
+        margin-top: 1rem;
+        padding-left: 1.5rem;
+    }
+    
+    .instruction-list li,
+    .gameplay-steps li {
+        margin-bottom: 0.75rem;
+        color: var(--text-secondary);
+    }
+    
+    .tips-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+    }
+    
+    .tip-card {
+        background: var(--bg-dark);
+        padding: 1.5rem;
+        border-radius: var(--border-radius);
+        text-align: center;
+    }
+    
+    .tip-icon {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .tip-card h4 {
+        margin-bottom: 0.5rem;
+        color: var(--primary);
+    }
+    
+    .features-list {
+        margin-top: 1.5rem;
+    }
+    
+    .feature-item {
+        display: flex;
+        align-items: start;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .feature-icon {
+        font-size: 1.5rem;
+        background: var(--primary);
+        color: var(--text-inverse);
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+    
+    .sidebar-widget {
+        background: var(--bg-card);
+        padding: 1.5rem;
+        border-radius: var(--border-radius);
+        margin-bottom: 1.5rem;
+    }
+    
+    .widget-title {
+        margin-bottom: 1rem;
+        color: var(--primary);
+    }
+    
+    .game-info-list .info-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.5rem 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .info-label {
+        color: var(--text-muted);
+    }
+    
+    .info-value {
+        color: var(--text-primary);
+        font-weight: 500;
+    }
+    
+    .tags-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    
+    .tag {
+        background: var(--primary);
+        color: var(--text-inverse);
+        padding: 0.25rem 0.75rem;
+        border-radius: var(--border-radius-sm);
+        font-size: var(--font-size-xs);
+        font-weight: 500;
+    }
+    
+    .share-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .share-btn {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.75rem 1rem;
+        background: var(--bg-dark);
+        color: var(--text-primary);
+        text-decoration: none;
+        border-radius: var(--border-radius-sm);
+        transition: var(--transition);
+        font-size: var(--font-size-sm);
+    }
+    
+    .share-btn:hover {
+        background: var(--primary);
+        color: var(--text-inverse);
+    }
+    
+    @media (max-width: 768px) {
+        .game-header-content {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .game-stats {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+        
+        .content-layout {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .tips-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .game-actions {
+            flex-direction: column;
+        }
+    }
+    </style>
+</body>
+</html>

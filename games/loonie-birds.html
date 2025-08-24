@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loonie Birds - Main Game Casual Arcade Online Gratis | Kontekst Lora</title>
+    <meta name="description" content="Mainkan Loonie Birds gratis! Terbang melalui dunia whimsical sambil tap dan hindari pipa tak berujung. Asah refleks dan capai skor tertinggi.">
+    <meta name="keywords" content="loonie birds, flappy bird, arcade game, casual game, bird game, game gratis, game online, endless game">
+    <meta name="author" content="Kontekst Lora Gaming">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Loonie Birds - Main Game Casual Arcade Online Gratis">
+    <meta property="og:description" content="Terbang melalui dunia whimsical sambil tap dan hindari pipa tak berujung!">
+    <meta property="og:type" content="game">
+    <meta property="og:url" content="https://kontextlora.site/games/loonie-birds.html">
+    <meta property="og:image" content="https://img.gamepix.com/games/loonie-birds/cover/loonie-birds.png?w=320">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Game",
+      "name": "Loonie Birds",
+      "description": "Terbang melalui dunia whimsical sambil tap dan hindari pipa tak berujung dalam game arcade yang mengasah refleks!",
+      "url": "https://kontextlora.site/games/loonie-birds.html",
+      "image": "https://img.gamepix.com/games/loonie-birds/cover/loonie-birds.png?w=320",
+      "gameLocation": "https://kontextlora.site/games/loonie-birds.html",
+      "genre": "Casual",
+      "playMode": "SinglePlayer",
+      "applicationCategory": "Game",
+      "operatingSystem": "Web Browser",
+      "contentRating": "Everyone",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "bestRating": "5",
+        "ratingCount": "2430"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "IDR"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="nav-logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">Kontekst Lora</span>
+                </a>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="/" class="nav-link">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/games/" class="nav-link active">Game</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle">Kategori</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/kategori/aksi.html">Game Aksi</a></li>
+                                <li><a href="/kategori/puzzle.html">Game Puzzle</a></li>
+                                <li><a href="/kategori/arcade.html">Game Arcade</a></li>
+                                <li><a href="/kategori/strategi.html">Game Strategi</a></li>
+                                <li><a href="/kategori/olahraga.html">Game Olahraga</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/blog/" class="nav-link">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/tentang-kami.html" class="nav-link">Tentang</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/kontak.html" class="nav-link">Kontak</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Cari game..." class="search-input" id="searchInput">
+                        <button class="search-btn" id="searchBtn">🔍</button>
+                    </div>
+                    
+                    <button class="nav-toggle" id="nav-toggle">
+                        <span class="nav-toggle-icon"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Game Header -->
+    <section class="game-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="/">Beranda</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="/games/">Game</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="/kategori/casual.html">Game Casual</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Loonie Birds</span>
+            </div>
+            
+            <div class="game-header-content">
+                <div class="game-thumbnail-large">
+                    <img src="https://img.gamepix.com/games/loonie-birds/cover/loonie-birds.png?w=320" alt="Loonie Birds Cover" loading="eager">
+                    <div class="play-overlay-large">
+                        <button class="play-btn-large" onclick="playGame('loonie-birds')">
+                            🎮 Main Sekarang
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="game-info-large">
+                    <div class="game-category-badge">Game Casual</div>
+                    <h1 class="game-title-large">Loonie Birds</h1>
+                    <p class="game-description-large">
+                        Terbang melalui dunia whimsical sambil tap dan hindari pipa tak berujung! Asah refleks Anda, 
+                        dorong batas kemampuan, dan rasakan gameplay yang adiktif dalam petualangan burung yang lucu ini. 
+                        Dengan kontrol sederhana tapi gameplay yang menantang, Loonie Birds menawarkan hiburan tanpa 
+                        batas untuk pemain segala usia. Capai skor tertinggi dan buktikan skill terbang Anda!
+                    </p>
+                    
+                    <div class="game-stats">
+                        <div class="stat-item">
+                            <div class="stat-icon">⭐</div>
+                            <div class="stat-info">
+                                <div class="stat-value">4.5/5</div>
+                                <div class="stat-label">Rating</div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-info">
+                                <div class="stat-value">24.3K</div>
+                                <div class="stat-label">Dimainkan</div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon">🏷️</div>
+                            <div class="stat-info">
+                                <div class="stat-value">Gratis</div>
+                                <div class="stat-label">Harga</div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon">📱</div>
+                            <div class="stat-info">
+                                <div class="stat-value">Semua</div>
+                                <div class="stat-label">Platform</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="game-actions">
+                        <button class="btn btn-primary btn-large" onclick="playGame('loonie-birds')">
+                            🎮 Main Game
+                        </button>
+                        <button class="btn btn-secondary" onclick="shareGame()">
+                            📤 Bagikan
+                        </button>
+                        <button class="btn btn-outline" onclick="addToFavorites()">
+                            ❤️ Favorit
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Content -->
+    <section class="game-content">
+        <div class="container">
+            <div class="content-layout">
+                <div class="main-content">
+                    <!-- Game Instructions -->
+                    <div class="content-section">
+                        <h2 class="section-title">Cara Bermain Loonie Birds</h2>
+                        <div class="game-instructions">
+                            <h3>Kontrol Dasar:</h3>
+                            <ul class="instruction-list">
+                                <li><strong>Klik Mouse/Tap:</strong> Burung terbang ke atas</li>
+                                <li><strong>Spasi:</strong> Alternatif untuk terbang</li>
+                                <li><strong>Lepas Kontrol:</strong> Burung jatuh karena gravitasi</li>
+                                <li><strong>R:</strong> Restart game setelah game over</li>
+                                <li><strong>P:</strong> Pause game</li>
+                                <li><strong>M:</strong> Mute/unmute suara</li>
+                            </ul>
+                            
+                            <h3>Gameplay:</h3>
+                            <ol class="gameplay-steps">
+                                <li>Burung bergerak otomatis dari kiri ke kanan</li>
+                                <li>Tap/klik untuk membuat burung terbang ke atas</li>
+                                <li>Hindari menabrak pipa atas dan bawah</li>
+                                <li>Lewati celah antar pipa untuk mendapat poin</li>
+                                <li>Jangan biarkan burung jatuh ke tanah</li>
+                                <li>Bertahan selama mungkin untuk skor tinggi</li>
+                                <li>Beat high score dan tantang teman</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <!-- Game Tips -->
+                    <div class="content-section">
+                        <h2 class="section-title">Tips & Trik</h2>
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <div class="tip-icon">🎯</div>
+                                <h4>Timing Rhythm</h4>
+                                <p>Temukan ritme tap yang konsisten. Jangan tap terlalu cepat atau terlalu lambat, cari sweet spot yang tepat.</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <div class="tip-icon">👀</div>
+                                <h4>Look Ahead</h4>
+                                <p>Selalu lihat pipa berikutnya sambil melewati yang sekarang. Antisipasi ketinggian celah untuk persiapan yang lebih baik.</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <div class="tip-icon">🧘</div>
+                                <h4>Tetap Tenang</h4>
+                                <p>Jangan panik saat hampir nabrak. Tetap fokus dan kontrol burung dengan gerakan halus dan terkendali.</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <div class="tip-icon">📈</div>
+                                <h4>Practice Makes Perfect</h4>
+                                <p>Latihan terus menerus. Setiap kali bermain, Anda akan semakin memahami fisika dan timing game.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Game Features -->
+                    <div class="content-section">
+                        <h2 class="section-title">Fitur Game</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <div class="feature-icon">🐦</div>
+                                <div class="feature-content">
+                                    <h4>Karakter Lucu</h4>
+                                    <p>Bermain dengan burung yang menggemaskan dalam dunia yang colorful dan whimsical.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">🎮</div>
+                                <div class="feature-content">
+                                    <h4>Kontrol Simpel</h4>
+                                    <p>One-tap control yang mudah dipelajari namun sulit dikuasai, cocok untuk semua usia.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">♾️</div>
+                                <div class="feature-content">
+                                    <h4>Endless Gameplay</h4>
+                                    <p>Tidak ada level yang berakhir, hanya tantangan yang semakin sulit seiring waktu.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">🏆</div>
+                                <div class="feature-content">
+                                    <h4>High Score System</h4>
+                                    <p>Sistem skor yang kompetitif untuk menantang diri sendiri dan berkompetisi dengan teman.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="sidebar">
+                    <!-- Game Info Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Informasi Game</h3>
+                        <div class="game-info-list">
+                            <div class="info-item">
+                                <span class="info-label">Developer:</span>
+                                <span class="info-value">GamePix</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Genre:</span>
+                                <span class="info-value">Casual, Arcade</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Mode:</span>
+                                <span class="info-value">Single Player</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Ukuran:</span>
+                                <span class="info-value">Browser Game</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Bahasa:</span>
+                                <span class="info-value">English</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Umur:</span>
+                                <span class="info-value">Semua Umur</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tags Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Tags</h3>
+                        <div class="tags-container">
+                            <span class="tag">bird</span>
+                            <span class="tag">casual</span>
+                            <span class="tag">arcade</span>
+                            <span class="tag">flappy</span>
+                            <span class="tag">reflexes</span>
+                            <span class="tag">endless</span>
+                            <span class="tag">one-tap</span>
+                            <span class="tag">family</span>
+                        </div>
+                    </div>
+
+                    <!-- Share Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Bagikan Game</h3>
+                        <div class="share-buttons">
+                            <a href="#" class="share-btn facebook" onclick="shareToFacebook()">
+                                📘 Facebook
+                            </a>
+                            <a href="#" class="share-btn twitter" onclick="shareToTwitter()">
+                                🐦 Twitter
+                            </a>
+                            <a href="#" class="share-btn whatsapp" onclick="shareToWhatsApp()">
+                                💬 WhatsApp
+                            </a>
+                            <a href="#" class="share-btn copy" onclick="copyLink()">
+                                📋 Copy Link
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Games -->
+    <section class="related-games">
+        <div class="container">
+            <h2 class="section-title">Game Serupa</h2>
+            <div class="games-grid">
+                <div class="game-card" onclick="window.location.href='/games/mushroom-raid.html'">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/mushroom-raid/icon/mushroom-raid.png?w=105" alt="Mushroom Raid" loading="lazy">
+                        <div class="game-category">Runner</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Mushroom Raid</h3>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card" onclick="window.location.href='/games/atomic-merge-2048.html'">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/atomic-merge-2048/icon/atomic-merge-2048.png?w=105" alt="Atomic Merge 2048" loading="lazy">
+                        <div class="game-category">Puzzle</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Atomic Merge 2048</h3>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card" onclick="window.location.href='/games/knife-madness.html'">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/knife-madness/icon/knife-madness.png?w=105" alt="Knife Madness" loading="lazy">
+                        <div class="game-category">Casual</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Knife Madness</h3>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">4.3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🎮</span>
+                        <span class="logo-text">Kontekst Lora</span>
+                    </div>
+                    <p class="footer-description">
+                        Platform game online gratis terbaik Indonesia dengan koleksi lengkap game berkualitas tinggi untuk semua usia.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Game</h3>
+                    <ul class="footer-links">
+                        <li><a href="/kategori/aksi.html">Game Aksi</a></li>
+                        <li><a href="/kategori/puzzle.html">Game Puzzle</a></li>
+                        <li><a href="/kategori/arcade.html">Game Arcade</a></li>
+                        <li><a href="/kategori/strategi.html">Game Strategi</a></li>
+                        <li><a href="/kategori/olahraga.html">Game Olahraga</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="/kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                        <li><a href="/syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+                        <li><a href="/kebijakan-cookie.html">Kebijakan Cookie</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Game Modal -->
+    <div class="game-modal" id="gameModal">
+        <div class="game-modal-content">
+            <button class="game-modal-close" id="closeModal">&times;</button>
+            <iframe class="game-iframe" id="gameIframe" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/js/main.js"></script>
+    
+    <script>
+        // Game-specific functionality
+        function shareGame() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Loonie Birds - Game Casual Arcade Online Gratis',
+                    text: 'Mainkan Loonie Birds gratis di Kontekst Lora!',
+                    url: window.location.href
+                });
+            } else {
+                copyLink();
+            }
+        }
+        
+        function addToFavorites() {
+            const favorites = JSON.parse(localStorage.getItem('favorite_games') || '[]');
+            const gameId = 'loonie-birds';
+            
+            if (!favorites.includes(gameId)) {
+                favorites.push(gameId);
+                localStorage.setItem('favorite_games', JSON.stringify(favorites));
+                showNotification('Game ditambahkan ke favorit!', 'success');
+            } else {
+                showNotification('Game sudah ada di favorit!', 'info');
+            }
+        }
+        
+        function shareToFacebook() {
+            window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}`, '_blank');
+        }
+        
+        function shareToTwitter() {
+            const text = 'Mainkan Loonie Birds gratis di Kontekst Lora!';
+            window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(window.location.href)}`, '_blank');
+        }
+        
+        function shareToWhatsApp() {
+            const text = `Mainkan Loonie Birds gratis di Kontekst Lora! ${window.location.href}`;
+            window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
+        }
+        
+        function copyLink() {
+            navigator.clipboard.writeText(window.location.href).then(() => {
+                showNotification('Link berhasil disalin!', 'success');
+            });
+        }
+    </script>
+    
+    <style>
+    /* Game page specific styles - same as previous games */
+    .game-header {
+        background: linear-gradient(135deg, var(--bg-dark), var(--bg-light));
+        padding: 8rem 0 4rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .game-header-content {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 3rem;
+        align-items: start;
+    }
+    
+    .game-thumbnail-large {
+        position: relative;
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        aspect-ratio: 16/9;
+    }
+    
+    .game-thumbnail-large img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .play-overlay-large {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: var(--transition);
+    }
+    
+    .game-thumbnail-large:hover .play-overlay-large {
+        opacity: 1;
+    }
+    
+    .play-btn-large {
+        background: var(--primary);
+        color: var(--text-inverse);
+        border: none;
+        padding: 1rem 2rem;
+        border-radius: var(--border-radius);
+        font-size: var(--font-size-lg);
+        font-weight: 600;
+        cursor: pointer;
+        transition: var(--transition);
+    }
+    
+    .game-category-badge {
+        display: inline-block;
+        background: var(--accent);
+        color: var(--text-inverse);
+        padding: 0.5rem 1rem;
+        border-radius: var(--border-radius-sm);
+        font-size: var(--font-size-sm);
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+    
+    .game-title-large {
+        font-size: var(--font-size-4xl);
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+    }
+    
+    .game-description-large {
+        font-size: var(--font-size-lg);
+        color: var(--text-secondary);
+        line-height: 1.7;
+        margin-bottom: 2rem;
+    }
+    
+    .game-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .stat-item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 1rem;
+        background: var(--bg-card);
+        border-radius: var(--border-radius);
+    }
+    
+    .stat-icon {
+        font-size: 1.5rem;
+    }
+    
+    .stat-value {
+        font-size: var(--font-size-lg);
+        font-weight: 600;
+        color: var(--primary);
+    }
+    
+    .stat-label {
+        font-size: var(--font-size-sm);
+        color: var(--text-muted);
+    }
+    
+    .game-actions {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .btn-large {
+        padding: 1rem 2rem;
+        font-size: var(--font-size-lg);
+    }
+    
+    .content-layout {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 3rem;
+        margin-top: 3rem;
+    }
+    
+    .content-section {
+        background: var(--bg-card);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        margin-bottom: 2rem;
+    }
+    
+    .instruction-list,
+    .gameplay-steps {
+        margin-top: 1rem;
+        padding-left: 1.5rem;
+    }
+    
+    .instruction-list li,
+    .gameplay-steps li {
+        margin-bottom: 0.75rem;
+        color: var(--text-secondary);
+    }
+    
+    .tips-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+    }
+    
+    .tip-card {
+        background: var(--bg-dark);
+        padding: 1.5rem;
+        border-radius: var(--border-radius);
+        text-align: center;
+    }
+    
+    .tip-icon {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .tip-card h4 {
+        margin-bottom: 0.5rem;
+        color: var(--primary);
+    }
+    
+    .features-list {
+        margin-top: 1.5rem;
+    }
+    
+    .feature-item {
+        display: flex;
+        align-items: start;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .feature-icon {
+        font-size: 1.5rem;
+        background: var(--primary);
+        color: var(--text-inverse);
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+    
+    .sidebar-widget {
+        background: var(--bg-card);
+        padding: 1.5rem;
+        border-radius: var(--border-radius);
+        margin-bottom: 1.5rem;
+    }
+    
+    .widget-title {
+        margin-bottom: 1rem;
+        color: var(--primary);
+    }
+    
+    .game-info-list .info-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.5rem 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .info-label {
+        color: var(--text-muted);
+    }
+    
+    .info-value {
+        color: var(--text-primary);
+        font-weight: 500;
+    }
+    
+    .tags-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    
+    .tag {
+        background: var(--primary);
+        color: var(--text-inverse);
+        padding: 0.25rem 0.75rem;
+        border-radius: var(--border-radius-sm);
+        font-size: var(--font-size-xs);
+        font-weight: 500;
+    }
+    
+    .share-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .share-btn {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.75rem 1rem;
+        background: var(--bg-dark);
+        color: var(--text-primary);
+        text-decoration: none;
+        border-radius: var(--border-radius-sm);
+        transition: var(--transition);
+        font-size: var(--font-size-sm);
+    }
+    
+    .share-btn:hover {
+        background: var(--primary);
+        color: var(--text-inverse);
+    }
+    
+    @media (max-width: 768px) {
+        .game-header-content {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .game-stats {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+        
+        .content-layout {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .tips-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .game-actions {
+            flex-direction: column;
+        }
+    }
+    </style>
+</body>
+</html>

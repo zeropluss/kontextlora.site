@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Gaming Indonesia - Tips & Berita Game Terkini | Kontekst Lora</title>
+    <meta name="description" content="Baca artikel gaming terbaru, tips bermain game, review game online, dan berita dunia gaming Indonesia di blog Kontekst Lora. Update setiap hari!">
+    <meta name="keywords" content="blog gaming, tips game, berita game, review game, artikel gaming indonesia, gaming news">
+    <meta name="author" content="Kontekst Lora Gaming">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Blog Gaming Indonesia - Tips & Berita Game Terkini">
+    <meta property="og:description" content="Artikel gaming terbaru, tips bermain, dan berita dunia gaming Indonesia.">
+    <meta property="og:type" content="blog">
+    <meta property="og:url" content="https://kontextlora.site/blog/">
+    
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Blog Gaming Kontekst Lora",
+      "description": "Blog gaming Indonesia dengan artikel, tips, dan berita game terkini",
+      "url": "https://kontextlora.site/blog/",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kontekst Lora"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="nav-logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">Kontekst Lora</span>
+                </a>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="/" class="nav-link">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/games/" class="nav-link">Game</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle">Kategori</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/kategori/aksi.html">Game Aksi</a></li>
+                                <li><a href="/kategori/puzzle.html">Game Puzzle</a></li>
+                                <li><a href="/kategori/arcade.html">Game Arcade</a></li>
+                                <li><a href="/kategori/strategi.html">Game Strategi</a></li>
+                                <li><a href="/kategori/olahraga.html">Game Olahraga</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/blog/" class="nav-link active">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/tentang-kami.html" class="nav-link">Tentang</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/kontak.html" class="nav-link">Kontak</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Cari artikel..." class="search-input" id="searchInput">
+                        <button class="search-btn" id="searchBtn">🔍</button>
+                    </div>
+                    
+                    <button class="nav-toggle" id="nav-toggle">
+                        <span class="nav-toggle-icon"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="/">Beranda</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Blog</span>
+            </div>
+            <h1 class="page-title">Blog Gaming Indonesia</h1>
+            <p class="page-subtitle">Artikel, tips, berita, dan panduan gaming terlengkap untuk para gamer Indonesia</p>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="featured-article">
+        <div class="container">
+            <div class="featured-post">
+                <div class="featured-image">
+                    <img src="/images/blog/featured-game-trends-2024.jpg" alt="Tren Game 2024" loading="lazy">
+                    <div class="featured-category">Trending</div>
+                </div>
+                <div class="featured-content">
+                    <div class="featured-meta">
+                        <time datetime="2024-01-20">20 Januari 2024</time>
+                        <span class="reading-time">8 menit baca</span>
+                    </div>
+                    <h2 class="featured-title">
+                        <a href="/blog/tren-game-2024-indonesia.html">Tren Game Online Terpopuler 2024: Apa yang Harus Diketahui Gamer Indonesia</a>
+                    </h2>
+                    <p class="featured-excerpt">
+                        Tahun 2024 membawa revolusi besar dalam dunia gaming Indonesia. Dari mobile gaming hingga 
+                        e-sports, mari kita bahas tren yang akan mendominasi industri game tahun ini dan bagaimana 
+                        dampaknya terhadap komunitas gamer Indonesia.
+                    </p>
+                    <a href="/blog/tren-game-2024-indonesia.html" class="read-more-btn">Baca Selengkapnya →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section class="blog-categories">
+        <div class="container">
+            <h2 class="section-title">Kategori Artikel</h2>
+            <div class="categories-filter">
+                <button class="category-btn active" data-category="all">Semua</button>
+                <button class="category-btn" data-category="tips">Tips Gaming</button>
+                <button class="category-btn" data-category="review">Review Game</button>
+                <button class="category-btn" data-category="news">Berita</button>
+                <button class="category-btn" data-category="guide">Panduan</button>
+                <button class="category-btn" data-category="industry">Industri</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Articles -->
+    <section class="latest-articles">
+        <div class="container">
+            <div class="content-layout">
+                <div class="articles-grid" id="articlesGrid">
+                    <!-- Article 1 -->
+                    <article class="blog-card" data-category="tips">
+                        <div class="blog-thumbnail">
+                            <img src="/images/blog/10-game-online-terbaik-2024.jpg" alt="10 Game Online Terbaik 2024" loading="lazy">
+                            <div class="blog-category">Tips Gaming</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <time datetime="2024-01-18">18 Januari 2024</time>
+                                <span class="author">Admin</span>
+                                <span class="reading-time">5 menit</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="/blog/10-game-online-terbaik-2024.html">10 Game Online Terbaik yang Wajib Dimainkan di 2024</a>
+                            </h3>
+                            <p class="blog-excerpt">Temukan rekomendasi game online paling seru dan populer tahun 2024 yang tidak boleh terlewatkan oleh para gamer Indonesia.</p>
+                            <div class="blog-tags">
+                                <span class="tag">game online</span>
+                                <span class="tag">rekomendasi</span>
+                                <span class="tag">2024</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="blog-card" data-category="guide">
+                        <div class="blog-thumbnail">
+                            <img src="/images/blog/manfaat-game-puzzle.jpg" alt="Manfaat Game Puzzle" loading="lazy">
+                            <div class="blog-category">Kesehatan</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <time datetime="2024-01-16">16 Januari 2024</time>
+                                <span class="author">Dr. Maya</span>
+                                <span class="reading-time">7 menit</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="/blog/manfaat-bermain-game-puzzle-untuk-otak.html">Manfaat Bermain Game Puzzle untuk Kesehatan Otak dan Mental</a>
+                            </h3>
+                            <p class="blog-excerpt">Pelajari bagaimana bermain game puzzle dapat meningkatkan fungsi kognitif, memori, dan menjaga kesehatan mental Anda secara alami.</p>
+                            <div class="blog-tags">
+                                <span class="tag">puzzle</span>
+                                <span class="tag">kesehatan</span>
+                                <span class="tag">otak</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="blog-card" data-category="industry">
+                        <div class="blog-thumbnail">
+                            <img src="/images/blog/sejarah-game-arcade.jpg" alt="Sejarah Game Arcade" loading="lazy">
+                            <div class="blog-category">Sejarah</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <time datetime="2024-01-14">14 Januari 2024</time>
+                                <span class="author">Rahman</span>
+                                <span class="reading-time">9 menit</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="/blog/sejarah-game-arcade-klasik-yang-populer.html">Sejarah Game Arcade Klasik yang Masih Populer Hingga Kini</a>
+                            </h3>
+                            <p class="blog-excerpt">Jelajahi perjalanan sejarah game arcade dari era 1970an hingga menjadi fenomena global yang kita kenal sekarang.</p>
+                            <div class="blog-tags">
+                                <span class="tag">arcade</span>
+                                <span class="tag">sejarah</span>
+                                <span class="tag">klasik</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article class="blog-card" data-category="tips">
+                        <div class="blog-thumbnail">
+                            <img src="/images/blog/tips-gaming-pemula.jpg" alt="Tips Gaming Pemula" loading="lazy">
+                            <div class="blog-category">Tips Gaming</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <time datetime="2024-01-12">12 Januari 2024</time>
+                                <span class="author">Alex</span>
+                                <span class="reading-time">6 menit</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="/blog/tips-meningkatkan-skill-gaming-untuk-pemula.html">Tips Jitu Meningkatkan Skill Gaming untuk Pemula</a>
+                            </h3>
+                            <p class="blog-excerpt">Panduan lengkap untuk pemula yang ingin meningkatkan kemampuan bermain game dengan teknik dan strategi yang tepat.</p>
+                            <div class="blog-tags">
+                                <span class="tag">tips</span>
+                                <span class="tag">pemula</span>
+                                <span class="tag">skill</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 5 -->
+                    <article class="blog-card" data-category="review">
+                        <div class="blog-thumbnail">
+                            <img src="/images/blog/game-edukatif-anak.jpg" alt="Game Edukatif Anak" loading="lazy">
+                            <div class="blog-category">Review</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <time datetime="2024-01-10">10 Januari 2024</time>
+                                <span class="author">Lisa</span>
+                                <span class="reading-time">8 menit</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="/blog/game-edukatif-terbaik-untuk-anak-anak.html">Review Game Edukatif Terbaik untuk Anak-anak Indonesia</a>
+                            </h3>
+                            <p class="blog-excerpt">Temukan koleksi game edukatif yang tidak hanya menghibur tetapi juga mendidik dan mengembangkan kreativitas anak-anak.</p>
+                            <div class="blog-tags">
+                                <span class="tag">edukatif</span>
+                                <span class="tag">anak</span>
+                                <span class="tag">review</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article class="blog-card" data-category="industry">
+                        <div class="blog-thumbnail">
+                            <img src="/images/blog/perkembangan-game-teknologi.jpg" alt="Perkembangan Game dan Teknologi" loading="lazy">
+                            <div class="blog-category">Industri</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <time datetime="2024-01-08">8 Januari 2024</time>
+                                <span class="author">Tech Team</span>
+                                <span class="reading-time">10 menit</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="/blog/perkembangan-teknologi-game-dari-masa-ke-masa.html">Evolusi Teknologi Game: Dari Pixel Art hingga Virtual Reality</a>
+                            </h3>
+                            <p class="blog-excerpt">Menyelami perjalanan perkembangan teknologi game dari era klasik hingga teknologi canggih masa kini seperti VR dan AR.</p>
+                            <div class="blog-tags">
+                                <span class="tag">teknologi</span>
+                                <span class="tag">evolusi</span>
+                                <span class="tag">VR</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Continue with more articles... -->
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="blog-sidebar">
+                    <!-- Popular Posts Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Artikel Populer</h3>
+                        <div class="popular-posts">
+                            <div class="popular-post">
+                                <div class="post-thumbnail">
+                                    <img src="/images/blog/thumb-mobile-vs-pc.jpg" alt="Mobile vs PC Gaming" loading="lazy">
+                                </div>
+                                <div class="post-info">
+                                    <h4><a href="/blog/mobile-vs-pc-gaming-mana-yang-lebih-baik.html">Mobile vs PC Gaming: Mana yang Lebih Baik?</a></h4>
+                                    <time datetime="2024-01-15">15 Jan 2024</time>
+                                </div>
+                            </div>
+                            
+                            <div class="popular-post">
+                                <div class="post-thumbnail">
+                                    <img src="/images/blog/thumb-gaming-addiction.jpg" alt="Mengatasi Kecanduan Game" loading="lazy">
+                                </div>
+                                <div class="post-info">
+                                    <h4><a href="/blog/cara-mengatasi-kecanduan-game-dengan-sehat.html">Cara Sehat Mengatasi Kecanduan Game</a></h4>
+                                    <time datetime="2024-01-13">13 Jan 2024</time>
+                                </div>
+                            </div>
+                            
+                            <div class="popular-post">
+                                <div class="post-thumbnail">
+                                    <img src="/images/blog/thumb-indonesian-games.jpg" alt="Game Indonesia Mendunia" loading="lazy">
+                                </div>
+                                <div class="post-info">
+                                    <h4><a href="/blog/game-indonesia-yang-mendunia.html">Game Buatan Indonesia yang Go International</a></h4>
+                                    <time datetime="2024-01-11">11 Jan 2024</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categories Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Kategori</h3>
+                        <div class="categories-list">
+                            <a href="#" class="category-link">Tips Gaming <span class="post-count">(15)</span></a>
+                            <a href="#" class="category-link">Review Game <span class="post-count">(12)</span></a>
+                            <a href="#" class="category-link">Berita Gaming <span class="post-count">(8)</span></a>
+                            <a href="#" class="category-link">Panduan <span class="post-count">(10)</span></a>
+                            <a href="#" class="category-link">Industri Gaming <span class="post-count">(6)</span></a>
+                            <a href="#" class="category-link">E-sports <span class="post-count">(4)</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter Widget -->
+                    <div class="sidebar-widget newsletter-widget">
+                        <h3 class="widget-title">Newsletter Gaming</h3>
+                        <p>Dapatkan artikel gaming terbaru langsung di email Anda!</p>
+                        <form class="newsletter-form-sidebar" id="sidebarNewsletterForm">
+                            <input type="email" placeholder="Email Anda..." class="newsletter-input-sidebar" required>
+                            <button type="submit" class="newsletter-btn-sidebar">Berlangganan</button>
+                        </form>
+                    </div>
+
+                    <!-- Tags Widget -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Tags Populer</h3>
+                        <div class="tags-cloud">
+                            <a href="#" class="tag-link">mobile gaming</a>
+                            <a href="#" class="tag-link">PC gaming</a>
+                            <a href="#" class="tag-link">e-sports</a>
+                            <a href="#" class="tag-link">indie games</a>
+                            <a href="#" class="tag-link">multiplayer</a>
+                            <a href="#" class="tag-link">RPG</a>
+                            <a href="#" class="tag-link">strategy</a>
+                            <a href="#" class="tag-link">puzzle</a>
+                            <a href="#" class="tag-link">arcade</a>
+                            <a href="#" class="tag-link">retro gaming</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination-section">
+                <div class="pagination">
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">Next →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2 class="newsletter-title">Jangan Lewatkan Artikel Gaming Terbaru!</h2>
+                    <p class="newsletter-subtitle">Berlangganan newsletter untuk mendapatkan tips, review, dan berita gaming langsung di email Anda</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Masukkan email Anda..." class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">Berlangganan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🎮</span>
+                        <span class="logo-text">Kontekst Lora</span>
+                    </div>
+                    <p class="footer-description">
+                        Platform game online dan blog gaming terbaik Indonesia dengan konten berkualitas untuk komunitas gamer.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Blog</h3>
+                    <ul class="footer-links">
+                        <li><a href="/blog/">Artikel Terbaru</a></li>
+                        <li><a href="#" onclick="filterCategory('tips')">Tips Gaming</a></li>
+                        <li><a href="#" onclick="filterCategory('review')">Review Game</a></li>
+                        <li><a href="#" onclick="filterCategory('news')">Berita</a></li>
+                        <li><a href="#" onclick="filterCategory('guide')">Panduan</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="/kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                        <li><a href="/syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+                        <li><a href="/kebijakan-cookie.html">Kebijakan Cookie</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2024 Kontekst Lora. Semua hak cipta dilindungi undang-undang.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+    <!-- JavaScript -->
+    <script src="/js/main.js"></script>
+    
+    <script>
+        // Blog specific functionality
+        function filterCategory(category) {
+            const articles = document.querySelectorAll('.blog-card');
+            const buttons = document.querySelectorAll('.category-btn');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            if (category === 'all') {
+                document.querySelector('[data-category="all"]').classList.add('active');
+            } else {
+                document.querySelector(`[data-category="${category}"]`).classList.add('active');
+            }
+            
+            // Filter articles
+            articles.forEach(article => {
+                if (category === 'all' || article.dataset.category === category) {
+                    article.style.display = 'block';
+                    article.classList.add('fade-in');
+                } else {
+                    article.style.display = 'none';
+                }
+            });
+            
+            // Analytics
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'blog_filter', {
+                    'event_category': 'Blog',
+                    'event_label': category
+                });
+            }
+        }
+        
+        // Category button event listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.dataset.category;
+                    filterCategory(category);
+                });
+            });
+            
+            // Sidebar newsletter form
+            const sidebarForm = document.getElementById('sidebarNewsletterForm');
+            if (sidebarForm) {
+                sidebarForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const email = this.querySelector('.newsletter-input-sidebar').value;
+                    if (email) {
+                        showNotification('Berhasil berlangganan newsletter blog!', 'success');
+                        this.reset();
+                    }
+                });
+            }
+        });
+    </script>
+    
+    <style>
+    /* Blog specific styles */
+    .page-header {
+        background: linear-gradient(135deg, var(--bg-dark), var(--bg-light));
+        padding: 8rem 0 4rem;
+        text-align: center;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .breadcrumb { margin-bottom: 2rem; font-size: var(--font-size-sm); }
+    .breadcrumb a { color: var(--text-secondary); text-decoration: none; transition: var(--transition); }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb-separator { margin: 0 0.5rem; color: var(--text-muted); }
+    .breadcrumb-current { color: var(--primary); }
+    
+    .featured-article { padding: 3rem 0; background: rgba(33, 38, 45, 0.3); }
+    .featured-post { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; background: var(--bg-card); border-radius: var(--border-radius); overflow: hidden; }
+    .featured-image { position: relative; }
+    .featured-image img { width: 100%; height: 100%; object-fit: cover; }
+    .featured-category { position: absolute; top: 1rem; left: 1rem; background: var(--primary); color: var(--text-inverse); padding: 0.5rem 1rem; border-radius: var(--border-radius-sm); font-size: var(--font-size-sm); font-weight: 600; }
+    .featured-content { padding: 2rem; display: flex; flex-direction: column; justify-content: center; }
+    .featured-meta { display: flex; gap: 1rem; margin-bottom: 1rem; color: var(--text-muted); font-size: var(--font-size-sm); }
+    .featured-title { font-size: var(--font-size-3xl); font-weight: 700; margin-bottom: 1rem; }
+    .featured-title a { color: var(--text-primary); text-decoration: none; transition: var(--transition); }
+    .featured-title a:hover { color: var(--primary); }
+    .featured-excerpt { color: var(--text-secondary); line-height: 1.7; margin-bottom: 2rem; }
+    .read-more-btn { color: var(--primary); font-weight: 600; text-decoration: none; transition: var(--transition); }
+    .read-more-btn:hover { color: var(--primary-light); }
+    
+    .blog-categories { padding: 2rem 0; background: var(--bg-card); }
+    .categories-filter { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+    .category-btn { background: transparent; border: 1px solid var(--border-color); color: var(--text-secondary); padding: 0.5rem 1.5rem; border-radius: var(--border-radius-sm); cursor: pointer; transition: var(--transition); }
+    .category-btn.active, .category-btn:hover { background: var(--primary); color: var(--text-inverse); border-color: var(--primary); }
+    
+    .content-layout { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; margin-top: 3rem; }
+    .articles-grid { display: grid; gap: 2rem; }
+    .blog-card { background: var(--bg-card); border-radius: var(--border-radius); overflow: hidden; transition: var(--transition); }
+    .blog-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .blog-thumbnail { position: relative; height: 200px; overflow: hidden; }
+    .blog-thumbnail img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+    .blog-card:hover .blog-thumbnail img { transform: scale(1.05); }
+    .blog-category { position: absolute; top: 1rem; left: 1rem; background: var(--primary); color: var(--text-inverse); padding: 0.25rem 0.75rem; border-radius: var(--border-radius-sm); font-size: var(--font-size-xs); font-weight: 600; }
+    .blog-content { padding: 1.5rem; }
+    .blog-meta { display: flex; gap: 1rem; margin-bottom: 1rem; color: var(--text-muted); font-size: var(--font-size-xs); }
+    .blog-title a { text-decoration: none; color: var(--text-primary); font-size: var(--font-size-lg); font-weight: 600; transition: var(--transition); }
+    .blog-title a:hover { color: var(--primary); }
+    .blog-excerpt { color: var(--text-secondary); margin: 1rem 0; line-height: 1.6; }
+    .blog-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .tag { background: var(--bg-dark); color: var(--text-secondary); padding: 0.25rem 0.75rem; border-radius: var(--border-radius-sm); font-size: var(--font-size-xs); }
+    
+    .blog-sidebar { display: flex; flex-direction: column; gap: 2rem; }
+    .sidebar-widget { background: var(--bg-card); padding: 1.5rem; border-radius: var(--border-radius); }
+    .widget-title { color: var(--primary); margin-bottom: 1rem; font-size: var(--font-size-lg); font-weight: 600; }
+    .popular-posts { display: flex; flex-direction: column; gap: 1rem; }
+    .popular-post { display: flex; gap: 1rem; }
+    .post-thumbnail { width: 60px; height: 60px; border-radius: var(--border-radius-sm); overflow: hidden; }
+    .post-thumbnail img { width: 100%; height: 100%; object-fit: cover; }
+    .post-info h4 { margin-bottom: 0.5rem; }
+    .post-info a { color: var(--text-primary); text-decoration: none; font-size: var(--font-size-sm); transition: var(--transition); }
+    .post-info a:hover { color: var(--primary); }
+    .post-info time { color: var(--text-muted); font-size: var(--font-size-xs); }
+    
+    .categories-list { display: flex; flex-direction: column; gap: 0.5rem; }
+    .category-link { display: flex; justify-content: space-between; color: var(--text-secondary); text-decoration: none; padding: 0.5rem 0; border-bottom: 1px solid var(--border-color); transition: var(--transition); }
+    .category-link:hover { color: var(--primary); }
+    .post-count { color: var(--text-muted); font-size: var(--font-size-sm); }
+    
+    .newsletter-widget { background: linear-gradient(135deg, var(--primary), var(--accent)); color: var(--text-inverse); }
+    .newsletter-widget .widget-title { color: var(--text-inverse); }
+    .newsletter-form-sidebar { display: flex; flex-direction: column; gap: 1rem; }
+    .newsletter-input-sidebar { padding: 0.75rem; border: none; border-radius: var(--border-radius-sm); }
+    .newsletter-btn-sidebar { background: var(--text-inverse); color: var(--primary); border: none; padding: 0.75rem; border-radius: var(--border-radius-sm); font-weight: 600; cursor: pointer; }
+    
+    .tags-cloud { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .tag-link { background: var(--bg-dark); color: var(--text-secondary); padding: 0.25rem 0.75rem; border-radius: var(--border-radius-sm); text-decoration: none; font-size: var(--font-size-xs); transition: var(--transition); }
+    .tag-link:hover { background: var(--primary); color: var(--text-inverse); }
+    
+    .pagination-section { text-align: center; margin-top: 3rem; }
+    .pagination { display: inline-flex; gap: 0.5rem; }
+    .page-btn { background: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-secondary); padding: 0.75rem 1rem; border-radius: var(--border-radius-sm); cursor: pointer; transition: var(--transition); }
+    .page-btn.active, .page-btn:hover { background: var(--primary); color: var(--text-inverse); border-color: var(--primary); }
+    
+    @media (max-width: 768px) {
+        .featured-post { grid-template-columns: 1fr; }
+        .content-layout { grid-template-columns: 1fr; }
+        .categories-filter { justify-content: flex-start; overflow-x: auto; padding: 0 1rem; }
+        .category-btn { white-space: nowrap; }
+        .blog-meta { flex-direction: column; gap: 0.5rem; }
+    }
+    </style>
+</body>
+</html>

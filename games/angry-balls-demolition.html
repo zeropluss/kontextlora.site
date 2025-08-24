@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angry Balls Demolition - Game Penghancur Gratis | Kontekst Lora</title>
+    <meta name="description" content="Mainkan Angry Balls Demolition gratis! Gunakan ketapel dengan presisi untuk menghancurkan rintangan dalam game aksi yang mendebarkan ini.">
+    <meta name="keywords" content="angry balls, demolition, game penghancur, ketapel, fisika, game gratis, browser game">
+    <meta name="author" content="Kontekst Lora Gaming">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Angry Balls Demolition - Game Penghancur Gratis">
+    <meta property="og:description" content="Gunakan ketapel dengan presisi untuk menghancurkan rintangan dalam game aksi yang mendebarkan!">
+    <meta property="og:type" content="game">
+    <meta property="og:url" content="https://kontextlora.site/games/angry-balls-demolition.html">
+    <meta property="og:image" content="https://img.gamepix.com/games/angry-balls/cover/angry-balls.png?w=320">
+    
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="nav-logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">Kontekst Lora</span>
+                </a>
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="/" class="nav-link">Beranda</a></li>
+                        <li class="nav-item"><a href="/games/" class="nav-link active">Game</a></li>
+                        <li class="nav-item"><a href="/blog/" class="nav-link">Blog</a></li>
+                        <li class="nav-item"><a href="/kontak.html" class="nav-link">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="nav-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Cari game..." class="search-input" id="searchInput">
+                        <button class="search-btn" id="searchBtn">🔍</button>
+                    </div>
+                    <button class="nav-toggle" id="nav-toggle"><span class="nav-toggle-icon"></span></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="game-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="/">Beranda</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="/games/">Game</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="/kategori/aksi.html">Game Aksi</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-current">Angry Balls Demolition</span>
+            </div>
+            
+            <div class="game-header-content">
+                <div class="game-thumbnail-large">
+                    <img src="https://img.gamepix.com/games/angry-balls/cover/angry-balls.png?w=320" alt="Angry Balls Demolition Cover" loading="eager">
+                    <div class="play-overlay-large">
+                        <button class="play-btn-large" onclick="playGame('angry-balls')">🎮 Main Sekarang</button>
+                    </div>
+                </div>
+                
+                <div class="game-info-large">
+                    <div class="game-category-badge">Game Aksi</div>
+                    <h1 class="game-title-large">Angry Balls Demolition</h1>
+                    <p class="game-description-large">
+                        Lepaskan kekacauan dengan presisi ketapel dalam Angry Balls Demolition! Navigasi level eksplosif, 
+                        manfaatkan fisika liar, dan hancurkan rintangan dengan cermat. Dengan setiap tembakan yang diperhitungkan, 
+                        rasakan sensasi aksi murni saat Anda memusnahkan jalan menuju kemenangan. Siapkan bidikan dan rangkul 
+                        tantangan penghancuran tertinggi!
+                    </p>
+                    
+                    <div class="game-stats">
+                        <div class="stat-item">
+                            <div class="stat-icon">⭐</div>
+                            <div class="stat-info">
+                                <div class="stat-value">4.6/5</div>
+                                <div class="stat-label">Rating</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-info">
+                                <div class="stat-value">8.9K</div>
+                                <div class="stat-label">Dimainkan</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">🏷️</div>
+                            <div class="stat-info">
+                                <div class="stat-value">Gratis</div>
+                                <div class="stat-label">Harga</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">📱</div>
+                            <div class="stat-info">
+                                <div class="stat-value">Semua</div>
+                                <div class="stat-label">Platform</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="game-actions">
+                        <button class="btn btn-primary btn-large" onclick="playGame('angry-balls')">🎮 Main Game</button>
+                        <button class="btn btn-secondary" onclick="shareGame()">📤 Bagikan</button>
+                        <button class="btn btn-outline" onclick="addToFavorites()">❤️ Favorit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="game-content">
+        <div class="container">
+            <div class="content-layout">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2 class="section-title">Cara Bermain Angry Balls Demolition</h2>
+                        <div class="game-instructions">
+                            <h3>Kontrol Dasar:</h3>
+                            <ul class="instruction-list">
+                                <li><strong>Mouse:</strong> Arahkan ketapel</li>
+                                <li><strong>Click & Hold:</strong> Tarik ketapel untuk menentukan kekuatan</li>
+                                <li><strong>Release:</strong> Lepaskan untuk menembak bola</li>
+                                <li><strong>Scroll:</strong> Zoom in/out untuk melihat level</li>
+                            </ul>
+                            
+                            <h3>Gameplay:</h3>
+                            <ol class="gameplay-steps">
+                                <li>Analisis struktur target dan titik lemah</li>
+                                <li>Arahkan ketapel dengan presisi tinggi</li>
+                                <li>Sesuaikan kekuatan tembakan berdasarkan jarak</li>
+                                <li>Lepaskan bola dan perhatikan efek fisika</li>
+                                <li>Hancurkan semua target dengan tembakan seminimal mungkin</li>
+                                <li>Dapatkan bintang berdasarkan efisiensi penghancuran</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2 class="section-title">Tips & Trik</h2>
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <div class="tip-icon">🎯</div>
+                                <h4>Presisi Tembakan</h4>
+                                <p>Bidik dengan hati-hati dan perhatikan trajektori. Manfaatkan pantulan dinding untuk mencapai target tersembunyi.</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">💥</div>
+                                <h4>Efek Domino</h4>
+                                <p>Cari struktur yang tidak stabil. Satu tembakan yang tepat bisa menyebabkan runtuhan berantai yang spektakuler.</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">⚡</div>
+                                <h4>Kekuatan Optimal</h4>
+                                <p>Tidak selalu perlu tembakan keras. Kadang tembakan lembut dengan sudut tepat lebih efektif.</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">🔄</div>
+                                <h4>Eksperimen Sudut</h4>
+                                <p>Coba berbagai sudut tembakan. Beberapa level memiliki solusi kreatif yang tidak terlihat jelas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2 class="section-title">Fitur Game</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <div class="feature-icon">🎪</div>
+                                <div class="feature-content">
+                                    <h4>Fisika Realistis</h4>
+                                    <p>Engine fisika canggih yang memberikan pengalaman tembakan dan hancuran yang realistis.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">🏗️</div>
+                                <div class="feature-content">
+                                    <h4>Level Beragam</h4>
+                                    <p>Puluhan level dengan struktur dan tantangan yang semakin kompleks.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">⭐</div>
+                                <div class="feature-content">
+                                    <h4>Sistem Bintang</h4>
+                                    <p>Dapatkan hingga 3 bintang di setiap level berdasarkan efisiensi dan skill.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">💣</div>
+                                <div class="feature-content">
+                                    <h4>Efek Eksplosif</h4>
+                                    <p>Visual dan sound effect yang memuaskan saat menghancurkan struktur.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sidebar">
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Informasi Game</h3>
+                        <div class="game-info-list">
+                            <div class="info-item"><span class="info-label">Developer:</span><span class="info-value">GamePix</span></div>
+                            <div class="info-item"><span class="info-label">Genre:</span><span class="info-value">Action, Physics</span></div>
+                            <div class="info-item"><span class="info-label">Mode:</span><span class="info-value">Single Player</span></div>
+                            <div class="info-item"><span class="info-label">Umur:</span><span class="info-value">Semua Umur</span></div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Tags</h3>
+                        <div class="tags-container">
+                            <span class="tag">ketapel</span>
+                            <span class="tag">fisika</span>
+                            <span class="tag">penghancur</span>
+                            <span class="tag">strategi</span>
+                            <span class="tag">presisi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="related-games">
+        <div class="container">
+            <h2 class="section-title">Game Serupa</h2>
+            <div class="games-grid">
+                <div class="game-card" onclick="window.location.href='/games/robo-tracker.html'">
+                    <div class="game-thumbnail">
+                        <img src="https://img.gamepix.com/games/robo-tracker/icon/robo-tracker.png?w=105" alt="Robo Tracker">
+                        <div class="game-category">Aksi</div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Robo Tracker</h3>
+                        <div class="game-meta">
+                            <div class="game-rating"><span class="stars">⭐⭐⭐⭐⭐</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2024 Kontekst Lora. Semua hak cipta dilindungi undang-undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="game-modal" id="gameModal">
+        <div class="game-modal-content">
+            <button class="game-modal-close" id="closeModal">&times;</button>
+            <iframe class="game-iframe" id="gameIframe" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="/js/main.js"></script>
+    <style>
+    .game-header {
+        background: linear-gradient(135deg, var(--bg-dark), var(--bg-light));
+        padding: 8rem 0 4rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+    .game-header-content { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: start; }
+    .game-thumbnail-large { position: relative; border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 16/9; }
+    .game-thumbnail-large img { width: 100%; height: 100%; object-fit: cover; }
+    .play-overlay-large { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0, 0, 0, 0.7); display: flex; align-items: center; justify-content: center; opacity: 0; transition: var(--transition); }
+    .game-thumbnail-large:hover .play-overlay-large { opacity: 1; }
+    .play-btn-large { background: var(--primary); color: var(--text-inverse); border: none; padding: 1rem 2rem; border-radius: var(--border-radius); font-size: var(--font-size-lg); font-weight: 600; cursor: pointer; }
+    .game-category-badge { display: inline-block; background: var(--accent); color: var(--text-inverse); padding: 0.5rem 1rem; border-radius: var(--border-radius-sm); font-size: var(--font-size-sm); font-weight: 600; margin-bottom: 1rem; }
+    .game-title-large { font-size: var(--font-size-4xl); font-weight: 700; margin-bottom: 1.5rem; }
+    .game-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
+    .stat-item { display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: var(--bg-card); border-radius: var(--border-radius); }
+    .content-layout { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; margin-top: 3rem; }
+    .content-section { background: var(--bg-card); padding: 2rem; border-radius: var(--border-radius); margin-bottom: 2rem; }
+    .tips-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1.5rem; }
+    .tip-card { background: var(--bg-dark); padding: 1.5rem; border-radius: var(--border-radius); text-align: center; }
+    .sidebar-widget { background: var(--bg-card); padding: 1.5rem; border-radius: var(--border-radius); margin-bottom: 1.5rem; }
+    @media (max-width: 768px) {
+        .game-header-content { grid-template-columns: 1fr; }
+        .content-layout { grid-template-columns: 1fr; }
+        .tips-grid { grid-template-columns: 1fr; }
+    }
+    </style>
+</body>
+</html>
